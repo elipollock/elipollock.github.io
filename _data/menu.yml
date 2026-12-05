@@ -19,6 +19,10 @@ entries:
         url: https://scholar.google.com/citations?user=HKlrfsgAAAAJ
       - title: CV
         url: Eli_Pollock_CV.pdf
+  - title: projects
+    entries:
+      - title: prismizer (live vocal harmonizer)
+        url: /prismizer/
   - title: posts
     post_list:
       limit: 5
