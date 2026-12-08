@@ -23,6 +23,8 @@ entries:
     entries:
       - title: prismizer (live vocal harmonizer)
         url: /prismizer/
+      - title: buddhabrot (draw the fractal by hand)
+        url: /buddhabrot/
   - title: posts
     post_list:
       limit: 5
