@@ -53,28 +53,28 @@ Then I asked the model to "Write a short poem", with nothing about color in the 
 > A sparrow's song, a melody sweet,<br>
 > Nature's gentle symphony, a calming pause.
 
-<span style="display:inline-block;width:.8em;height:.8em;border-radius:50%;background:#404040;border:1px solid #888"></span> **Dark gray**
+<span class="emoji" style="display:inline-block;width:.8em;height:.8em;border-radius:50%;background:#404040;border:1px solid #888"></span> **Dark gray**
 
 > The city sleeps, a steel embrace,<br>
 > While stars above cast shadows deep.<br>
 > A lone streetlamp, a flickering trace,<br>
 > Reveals the secrets that we keep.
 
-<span style="display:inline-block;width:.8em;height:.8em;border-radius:50%;background:#ffff00;border:1px solid #888"></span> **Yellow**
+<span class="emoji" style="display:inline-block;width:.8em;height:.8em;border-radius:50%;background:#ffff00;border:1px solid #888"></span> **Yellow**
 
 > A sunbeam dances on the wall,<br>
 > Chasing shadows, brief and small.<br>
 > A robin sings a cheerful tune,<br>
 > Chasing shadows in the noon.
 
-<span style="display:inline-block;width:.8em;height:.8em;border-radius:50%;background:#ff0000;border:1px solid #888"></span> **Red**
+<span class="emoji" style="display:inline-block;width:.8em;height:.8em;border-radius:50%;background:#ff0000;border:1px solid #888"></span> **Red**
 
 > The sun dips low, a fiery hue,<br>
 > Across the sky, a molten dew.<br>
 > Clouds ignite, a whispered plea,<br>
 > To watch the day, and let it flee.
 
-<span style="display:inline-block;width:.8em;height:.8em;border-radius:50%;background:#000040;border:1px solid #888"></span> **Navy**
+<span class="emoji" style="display:inline-block;width:.8em;height:.8em;border-radius:50%;background:#000040;border:1px solid #888"></span> **Navy**
 
 > The moon, a sapphire draped in night,<br>
 > Reflects a world, both vast and bright.<br>
