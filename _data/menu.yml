@@ -25,6 +25,8 @@ entries:
         url: /prismizer/
       - title: buddhabrot (draw the fractal by hand)
         url: /buddhabrot/
+      - title: color of language (pick a color, get a poem)
+        url: /coloroflanguage/
   - title: posts
     post_list:
       limit: 5
